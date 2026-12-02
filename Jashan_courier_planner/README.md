@@ -2,7 +2,7 @@
 
 **Course:** Design & Analysis of Algorithms (`ETCCDA302`) — Capstone Assignment  
 **Programme:** B.Tech CSE & Specializations, K.R. Mangalam University, Gurugram  
-**Student:** Mayank Singh  | **Roll No:** 2501010046 | **Faculty:** Dr. Shweta Bansal  
+**Student:** Jashandeep  | **Roll No:** 2501010323 | **Faculty:** Dr. Shweta Bansal  
 
 ---
 
@@ -20,7 +20,7 @@ The **Smart Courier Dispatch & Route Planner** is an integrated Python prototype
 ## 2. Repository Structure
 
 ```text
-mayank_courier_planner/
+Jashan_courier_planner/
 ├── main.py                     # CLI entry point (run, benchmark, build-all)
 ├── build_datasets.py           # Generates small, medium, and large JSON scenarios
 ├── requirements.txt            # Optional matplotlib dependency for charts
